@@ -1,4 +1,4 @@
-import './app.css'
+import './App.css'
 import { useState } from 'react'
 import axios from 'axios'
 import Markdown from 'react-markdown'
