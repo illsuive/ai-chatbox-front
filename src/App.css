@@ -1,0 +1,141 @@
+html, body {
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #eef2f3, #8e9eab);
+  color: #333;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+#main {
+  display: flex;
+  justify-content: space-around;
+  align-self: center;
+  border: 2px solid rgba(0, 0, 0, 0.1);
+  width: 95%;
+  height: 95%;
+  margin: 10px auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  background: #ffffff;
+}
+
+#left, #right {
+  border: 2px solid rgba(0, 0, 0, 0.1);
+  width: 49%;
+  height: 98%;
+  margin: auto 10px;
+  border-radius: 15px;
+  overflow-y: auto;
+  background: #f9f9f9;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#left:hover, #right:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+#left {
+  display: grid;
+  align-items: end;
+}
+
+#inputs {
+  height: 80%;
+  width: 90%;
+  margin: 10px auto;
+  display: grid;
+  border: 2px solid rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+button {
+  border-radius: 5px;
+  background-color: #4CAF50;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  width: 70%;
+  margin: 10px auto;
+  height: 50px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+input[type="text"] {
+  width: 90%;
+  margin: 10px auto;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1.5rem;
+  
+  padding: 5px;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  height: 80%;
+}
+
+input[type="text"]:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+  outline: none;
+}
+
+h1 , p {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #333;
+  margin: 20px 0;
+}
+
+/* Styling for the output container */
+#right {
+  flex-grow: 1; /* This makes the output div take up the remaining space */
+  background-color: #f0f0f0; /* A light gray background */
+  border-radius: 10px; /* Rounded corners */
+  padding: 20px; /* Space inside the box */
+  margin-left: 20px; /* Space from the input side */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* A subtle shadow */
+  overflow-y: auto; /* Adds a scrollbar if the content gets too long */
+  white-space: pre-wrap; /* Keeps line breaks and spaces from the response */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; /* A clean, modern font */
+  color: #333; /* Darker text for readability */
+}
+
+
+/* CSS for the loading state */
+.loading-text {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.2em; /* Slightly larger text */
+  color: #888; /* A muted color */
+  text-align: center;
+  animation: pulse 1.5s infinite ease-in-out; /* Apply the animation */
+}
+
+/* The animation that makes the text "pulse" */
+@keyframes pulse {
+  0% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.5;
+  }
+}
