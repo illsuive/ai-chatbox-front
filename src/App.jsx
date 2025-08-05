@@ -22,7 +22,7 @@ function App() {
 
     setLoading(true); // Start loading state
     try {
-      let response = await axios.post('http://localhost:3000/ask', { prompt : input  });
+      let response = await axios.post('https://ai-chatbox-lyai.onrender.com', { prompt : input  });
       setOutput(response.data);
       setInput("");
       setLoading(false);
