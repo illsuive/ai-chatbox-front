@@ -27,7 +27,7 @@ function App() {
       setInput("");
       setLoading(false);
     } catch (error) {
-      console.error("Error:", error.response ? error.response.data : error.message);
+      console.log("somthing wrong");
     }finally {
       setLoading(false); // End loading state
     }
